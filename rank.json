@@ -4,20 +4,20 @@
   "tier": "EMERALD",
   "division": "II",
   "lp": 55,
-  "wins_today": 3,
-  "losses_today": 1,
+  "wins_today": 4,
+  "losses_today": 3,
   "lp_today": 43,
-  "season_wins": 550,
-  "season_losses": 530,
+  "season_wins": 551,
+  "season_losses": 532,
   "show_today": true,
   "queue": "RANKED_SOLO_5x5",
-  "updated": "2026-12-20T17:35:57+13:00",
+  "updated": "2026-12-20T23:26:22+13:00",
   "ladder_tier": "DIAMOND",
   "ladder_division": "IV",
   "verse_bump": 12,
   "verse_hold": {
     "ref": "Matthew 6:33",
-    "text": "But seek first God’s Kingdom, and his righteousness; and all these things will be given to you as well.",
+    "text": "But seek first God\u2019s Kingdom, and his righteousness; and all these things will be given to you as well.",
     "until_wins": 1
   }
 }
